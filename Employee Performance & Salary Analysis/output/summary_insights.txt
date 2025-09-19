@@ -1,0 +1,7 @@
+Employee Performance & Salary Analysis — Summary Insights
+
+- Salary distribution skewness: 1.00 (positive means right-skew).
+- Top average salary department: Finance (~108333 average).
+- Correlation between experience and salary: 0.84 (1 strong positive).
+- Correlation between performance score and salary: 0.90.
+- Department with largest salary spread (IQR): Engineering (IQR=42000).

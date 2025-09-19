@@ -1,0 +1,21 @@
+EmployeeID,Name,Department,Experience_Years,Salary,PerformanceScore
+E1001,Alice Johnson,Engineering,3,72000,75
+E1002,Bob Smith,Sales,5,55000,68
+E1003,Carol White,HR,7,48000,72
+E1004,David Brown,Marketing,10,60000,80
+E1005,Eva Green,Finance,12,85000,85
+E1006,Frank Black,Engineering,8,95000,90
+E1007,Grace Hall,Sales,2,45000,60
+E1008,Henry King,Customer Success,4,42000,65
+E1009,Ivy Moore,Engineering,15,120000,92
+E1010,Jack Lee,Finance,20,130000,88
+E1011,Karen Adams,Marketing,6,58000,70
+E1012,Liam Scott,HR,9,52000,73
+E1013,Mia Young,Engineering,5,78000,77
+E1014,Noah Clark,Sales,11,72000,82
+E1015,Olivia Lewis,Customer Success,3,40000,62
+E1016,Paul Walker,Finance,14,110000,87
+E1017,Quinn Baker,Marketing,2,50000,64
+E1018,Ryan Harris,Engineering,18,140000,95
+E1019,Sophia Nelson,HR,12,60000,78
+E1020,Tom Carter,Sales,7,65000,75
